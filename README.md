@@ -10,7 +10,7 @@ Estudante de Engenharia de Software da PUCPR (formatura em dez/2026, média gera
 
 ## Experiência
 
-**Estagiário de TI (foco em dados), Oregon Tool** (jan–mar 2026) — corrigi a atualização do formato de datas de um dashboard, criei uma tela de produtividade de máquinas por planta e automatizei com Python um fluxo de ETL que reúne mais de 4 planilhas (Python, SQL, Power BI, Excel).
+**Estagiário de TI (foco em dados), Oregon Tool** (jan–abr 2026) — corrigi a atualização do formato de datas de um dashboard, criei uma tela de produtividade de máquinas por planta e automatizei com Python um fluxo de ETL que reúne mais de 4 planilhas (Python, SQL, Power BI, Excel).
 
 ## Projetos em destaque
 
